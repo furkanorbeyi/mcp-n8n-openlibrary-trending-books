@@ -134,7 +134,7 @@ Download `n8n-workflow.json` from this repository and import it directly into n8
   },
   "providers": [],
   "_sourceUrl": "https://openlibrary.org/trending/daily.json?limit=25",
-  "_extractedAt": "2026-11-28T11:32:15.497Z"
+  "_extractedAt": "2026-11-29T14:32:57.336Z"
 }
 ```
 
